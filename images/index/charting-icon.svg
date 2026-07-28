@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <g id="charting_icon" data-name="charting icon" transform="translate(-1073 -2005)">
+    <rect id="Rectangle_745" data-name="Rectangle 745" width="50" height="50" rx="25" transform="translate(1073 2005)" fill="#d10a0f"/>
+    <g id="Group_2521" data-name="Group 2521" transform="translate(913.342 1379.723)">
+      <g id="Group_547" data-name="Group 547" transform="translate(166 632)">
+        <path id="Ellipse_1" data-name="Ellipse 1" d="M18.277,2.215a16.067,16.067,0,0,0-6.251,30.862,16.067,16.067,0,0,0,12.5-29.6,15.959,15.959,0,0,0-6.251-1.261m0-2.215A18.277,18.277,0,1,1,0,18.277,18.277,18.277,0,0,1,18.277,0Z" fill="#ffcd05"/>
+        <path id="Ellipse_2" data-name="Ellipse 2" d="M11.077,2.215A8.862,8.862,0,0,0,4.811,17.343,8.862,8.862,0,0,0,17.343,4.811a8.8,8.8,0,0,0-6.266-2.6m0-2.215A11.077,11.077,0,1,1,0,11.077,11.077,11.077,0,0,1,11.077,0Z" transform="translate(7.2 7.2)" fill="#ffcd05"/>
+        <circle id="Ellipse_3" data-name="Ellipse 3" cx="3.323" cy="3.323" r="3.323" transform="translate(14.954 14.954)" fill="#ffcd05"/>
+        <path id="Ellipse_3_-_Outline" data-name="Ellipse 3 - Outline" d="M3.323,1.938A1.385,1.385,0,1,0,4.708,3.323,1.386,1.386,0,0,0,3.323,1.938M3.323,0A3.323,3.323,0,1,1,0,3.323,3.323,3.323,0,0,1,3.323,0Z" transform="translate(14.954 14.954)" fill="#ffcd05"/>
+        <circle id="Ellipse_4" data-name="Ellipse 4" cx="3.323" cy="3.323" r="3.323" transform="translate(7.2)" fill="#ffcd05"/>
+        <path id="Ellipse_4_-_Outline" data-name="Ellipse 4 - Outline" d="M3.323,1.938A1.385,1.385,0,1,0,4.708,3.323,1.386,1.386,0,0,0,3.323,1.938M3.323,0A3.323,3.323,0,1,1,0,3.323,3.323,3.323,0,0,1,3.323,0Z" transform="translate(7.2)" fill="#ffcd05"/>
+        <circle id="Ellipse_5" data-name="Ellipse 5" cx="3.323" cy="3.323" r="3.323" transform="translate(4.985 15.508)" fill="#ffcd05"/>
+        <path id="Ellipse_5_-_Outline" data-name="Ellipse 5 - Outline" d="M3.323,1.938A1.385,1.385,0,1,0,4.708,3.323,1.386,1.386,0,0,0,3.323,1.938M3.323,0A3.323,3.323,0,1,1,0,3.323,3.323,3.323,0,0,1,3.323,0Z" transform="translate(4.985 15.508)" fill="#ffcd05"/>
+        <circle id="Ellipse_6" data-name="Ellipse 6" cx="3.323" cy="3.323" r="3.323" transform="translate(29.908 7.2)" fill="#ffcd05"/>
+        <path id="Ellipse_6_-_Outline" data-name="Ellipse 6 - Outline" d="M3.323,1.938A1.385,1.385,0,1,0,4.708,3.323,1.386,1.386,0,0,0,3.323,1.938M3.323,0A3.323,3.323,0,1,1,0,3.323,3.323,3.323,0,0,1,3.323,0Z" transform="translate(29.908 7.2)" fill="#ffcd05"/>
+        <circle id="Ellipse_7" data-name="Ellipse 7" cx="3.323" cy="3.323" r="3.323" transform="translate(23.262 29.908)" fill="#ffcd05"/>
+        <path id="Ellipse_7_-_Outline" data-name="Ellipse 7 - Outline" d="M3.323,1.938A1.385,1.385,0,1,0,4.708,3.323,1.386,1.386,0,0,0,3.323,1.938M3.323,0A3.323,3.323,0,1,1,0,3.323,3.323,3.323,0,0,1,3.323,0Z" transform="translate(23.262 29.908)" fill="#ffcd05"/>
+        <path id="Line_76" data-name="Line 76" d="M.185,12.294l-1.907-1.127,7.2-12.185L7.386.11Z" transform="translate(20.43 4.054)" fill="#ffcd05"/>
+      </g>
+    </g>
+  </g>
+</svg>
