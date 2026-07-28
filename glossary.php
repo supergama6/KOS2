@@ -1,7 +1,7 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 

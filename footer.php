@@ -39,25 +39,45 @@
 				</div>
 				
 		</div>
+		</div>
+
+		<div class="container d-block d-md-none mobile-footer">
+			<a class="mobile-footer-brand" href="index.php">KOS Markets</a>
+			<div class="row">
+				<div class="col-6 mobile-footer-group">
+					<h5>About us</h5>
+					<a href="about.php">About us</a>
+					<a href="contact.php">Contact us</a>
+				</div>
+				<div class="col-6 mobile-footer-group">
+					<h5>Instrument</h5>
+					<a href="instrument.php">Instrument</a>
+					<a href="specification.php">Contract Specification</a>
+				</div>
+				<div class="col-6 mobile-footer-group">
+					<h5>Trading</h5>
+					<a href="accounts.php">Compare accounts</a>
+					<a href="funding.php">Funding</a>
+					<a href="demo.php">Demo trading</a>
+					<a href="hours.php">Market Hours</a>
+				</div>
+				<div class="col-6 mobile-footer-group">
+					<h5>Platforms</h5>
+					<a href="mt5.php">MetaTrader 5</a>
+					<a href="pamm.php">PAMM</a>
+				</div>
+			</div>
+		</div>
         
-		<div class="footer2 text-warp row ">
+		<div class="footer2 text-warp">
         	
            
-                <div class="">
-					<hr>
-					<p> <strong>RISK DECLARATION: </strong>CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.75% of retail investor accounts lose money when trading CFDs with this provider.You should consider whether you understand how CFDs work and whether you can afford to take the high risk of losing your money. You should not risk more than you are prepared to lose.Please ensure you fully understand the risks associated with the product and read our full risk disclosure statement.
-</p><p>
-XTB Limited is authorised and regulated by the Cyprus Securities and Exchange Commission with CIF Licence number 169/12. XTB Limited is located at Pikioni 10, Building: Highsight Rentals Ltd, 3075, Limassol, Cyprus
-</p><p>
-XTB Limited does not offer services to residents of USA.
-</p><p>
-XTB is a trademark of XTB Group. XTB Group includes but is not limited to following entities:
-<br>XTB S.A is authorised and regulated by the Komisja Nadzoru Finansowego (KNF) in Poland
-<br>XTB Limited (UK) is authorised and regulated by the Financial Conduct Authority in United Kingdom (License No. FRN 522157)
-<br>XTB Limited (CY) is authorized and regulated by the Cyprus Securities and Exchange Commission in Cyprus. (License No.169/12)</p>
-				<hr>
+				<div class="container">
+					<p><strong>Market Risk:</strong> Trading in the financial markets has large potential rewards, but also large potential risk. You must be aware of the risks and be willing to accept them in order to invest in the markets. Don't invest and trade with money which you can't afford to lose. Forex Trading are not allowed in some countries, before investing your money, make sure whether your country is allowing this or not.</p>
+					<p><strong>Disclaimer:</strong> Derivative products are highly leveraged, carry a high level of risk and may not be appropriate for all investors. The material on this website is intended for illustrative purposes and general information only. It does not constitute financial advice nor does it take into account your investment objectives, financial situation or particular needs. Commission, interest, platform fees, dividends, variation margin and other fees and charges may apply to financial products or services available from KOS Markets Limited. The information on this website is not intended for residents of certain jurisdictions and are not intended for distribution to, or use by, any person or entity in any jurisdiction where such distribution or use may be contrary to any local laws or regulations of that jurisdiction. Those who access this website do so on their own initiative. The release does not constitute any invitation to trade.</p>
+					<p>KOS Markets Limited is incorporated in St Lucia with registration number 2026-00467. The registered address is Ground Floor, The Sotheby Building, Rodney Bay, Gros-Islet, Saint Lucia. The physical address is 477/34 Sutthiporn Soi, Prachasongkhro 2 Road, Din Daeng Subdistrict, Din Daeng District, Bangkok, Thailand.</p>
+					<p>Our services are not available to residents of specific jurisdictions including Afghanistan, Canada, Cuba, Iraq, Iran, Liberia, Libya, Myanmar, Palestine, Denmark, Italy, Russia, Slovenia, Sweden, Somalia, Syria, Sudan, Yemen, Spain, European Union, Malaysia, Indonesia, Vietnam, Thailand, and the United States, as well as any jurisdictions that are included on the FATF and EU/UN sanctions lists.</p>
 				</div>
-				<p class="pb-4">Copyright 2025 &copy; XTB Brokers</p>
 				
 					
         </div>

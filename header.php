@@ -62,8 +62,8 @@
 				</div>
 				<div class="col pl-0 text-right d-none d-lg-block d-print-block header_menu_right">	
 					<div class="top_login" >
-						<a href="contact.php" class="btn btn-primary2"><strong>Try a demo</strong></a>
-						<a href="contact.php" class="btn btn-primary"><strong>Create account</strong></a>
+						<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
+						<a href="https://client.kosmarkets.com/login" class="btn btn-primary"><strong>Login</strong></a>
 						
 					</div>
 					
@@ -156,7 +156,7 @@
 						  </div>
 						</li>						
 						<li class="nav-item dropdown float-right">
-							<a href="contact.php" class="btn btn-primary phone_top m-0 "><strong>Create account</strong></a>
+							<a href="https://client.kosmarkets.com/login" class="btn btn-primary phone_top m-0 "><strong>Login</strong></a>
 						</li>
 					</ul>
 				</div>

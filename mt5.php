@@ -1,7 +1,7 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 
@@ -31,10 +31,10 @@
     </defs>
 </svg> 4.5/5 on Google Play</span></h6>
 								<h2 class="fwb">The centre of all your <br> <span class="text-gradient">investments </span></h2>
-								<h5 class=" mb-4">Explore our modern, intuitive platform equipped with a suite of tools designed to help you navigate the challenges of today’s financial markets.</h5>
+								<h5 class=" mb-4">Explore our modern, intuitive platform equipped with a suite of tools designed to help you navigate the challenges of today's financial markets.</h5>
 								<div class="pt-2 pb-4 banner_btn">											
-									<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-									<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 									
 								</div>
 							</div>
@@ -52,7 +52,7 @@
 		 
 <!-- banner end -->
 	<div class="container-fluid" style="background:#fff;">
-	<div class="container maket_header">
+	<div class="container maket_header mt5-management-section">
 		
 		<div class="row justify-content-center align-items-center">
 			<div class="col-sm-6">
@@ -62,7 +62,7 @@
 						<h2 class="fwb">Stay in control of your portfolio</h2>						
 					</div>
 				</div>
-				<ul class="app_ys">
+				<ul class="app_ys mt5-management-options">
 					<li class="active">						
 						
 						<div style="width:100%;">
@@ -94,13 +94,13 @@
 					</li>
 									
 				</ul>
-				<div class="pt-3 banner_btn">											
-					<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
+				<div class="pt-3 banner_btn mt5-management-action">
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
 					
 				</div>
 			</div>
 			<div class="col-sm-6 text-center">
-				<div id="image-viewer">
+				<div id="image-viewer" class="mt5-management-visual">
 				  <img src="/images/index/desktop-01.png" width="">
 				  <img src="/images/index/desktop-02.png" width="" style="display: none;">
 				  <img src="/images/index/desktop-03.png" width="" style="display: none;">			   
@@ -114,36 +114,36 @@
 <div class="container-fluid maket_header "style="background:#f5f5f5;">
 	<div class="container p-0">
 		<div class="row justify-content-center align-items-center pb16">
-			<div class="col-sm-9 text-center pb-5">
+			<div class="col-sm-9 text-center pb-5 mt5-powerful-intro">
 				<img src="images/index/mt5.webp">
 				<h2 class="fwb pt-4 pb-4">Trade with  <span class="text-gradient">Powerful MetaTrader 5 </span></h2>
-				<h5>Access algorithmic trading, a full range of technical and fundamental analysis tools, advanced charting, trading signals, and more. MetaTrader 5 builds on the legacy of MT4 with upgraded features for today’s markets. Whether you’re trading forex, CFDs, or exploring multiple asset classes, MT5 delivers the advanced capabilities to support your trading development.</h5>
+				<h5>Access algorithmic trading, a full range of technical and fundamental analysis tools, advanced charting, trading signals, and more. MetaTrader 5 builds on the legacy of MT4 with upgraded features for today's markets. Whether you're trading forex, CFDs, or exploring multiple asset classes, MT5 delivers the advanced capabilities to support your trading development.</h5>
 			</div>
 		</div>
-		<div class="row m-0 justify-content-center">
+		<div class="row m-0 justify-content-center mt5-feature-grid">
 			<div class="col-lg-3 col-6">
-				<div class="index_bg2 text-center border-0">
+				<div class="index_bg2 text-center border-0 mt5-feature-card">
 					<img src="images/index/flexible-trading-icon.svg">
 					<h4>Flexible trading</h4>
 					<h6>Use both netting and hedging systems, with access to instant, request, market, and exchange execution types.</h6>				
 				</div>
 			</div>
 			<div class="col-lg-3 col-6">
-				<div class="index_bg2 text-center border-0">
+				<div class="index_bg2 text-center border-0 mt5-feature-card">
 					<img src="images/index/technical-analysis-icon.svg">
 					<h4>Technical analysis</h4>
 					<h6>Leverage 38 built-in indicators, market depth, hedging and netting modes, 6 pending order types, 21 timeframes, and a wide array of analytical tools.</h6>				
 				</div>
 			</div>
 			<div class="col-lg-3 col-6">
-				<div class="index_bg2 text-center border-0">
+				<div class="index_bg2 text-center border-0 mt5-feature-card">
 					<img src="images/index/analysis-icon.svg">
 					<h4>Fundamental analysis</h4>
 					<h6>Stay informed with a global economic calendar and market news that may influence your positions.</h6>				
 				</div>
 			</div>
 			<div class="col-lg-3 col-6">
-				<div class="index_bg2 text-center border-0">
+				<div class="index_bg2 text-center border-0 mt5-feature-card">
 					<img src="images/index/hosting-icon.svg">
 					<h4>Virtual hosting (VPS)</h4>
 					<h6>Run automated strategies continuously and ensure fast execution. MT5 operates on a remote server even when your local device is offline.</h6>				
@@ -156,41 +156,40 @@
 <div class="container-fluid maket_header">
 	<div class="container p-0">
 		<div class="row justify-content-center align-items-center pb16">
-			<div class="col-sm-9 text-center pb-5">
+			<div class="col-sm-9 text-center pb-5 mt5-started-intro">
 				<h2 class="fwb pt-4 pb-4">Getting started with <span class="text-gradient">MT5</span></h2>
-				<h5 class="fwb pb-3">You can easily trade on MetaTrader 5 with your EMCTrading trading account.</h5>
-				<h6>With EMCTrading, MT5 is completely free to use and can be accessed from anywhere in the world</h6>
+				<h5 class="fwb pb-3">You can easily trade on MetaTrader 5 with your KOS Markets trading account.</h5>
+				<h6>With KOS Markets, MT5 is completely free to use and can be accessed from anywhere in the world</h6>
 				
 			</div>
 		</div>
 		<div class="row m-0 justify-content-center">
 			<div class="col-12 mb-5">
-				<div class="index_bg row m-0 border-0 align-items-center">
+				<div class="index_bg row m-0 border-0 align-items-center mt5-download-card">
 					<div  class="col-sm-4 text-center">
 						<img src="images/index/mt4-desktop-1.webp">
 					</div>
-					<div class="col-sm-7">
+					<div class="col-sm-7 mt5-download-copy">
 						<h2 class="fwb mb-4">MT5 Desktop</h2>
-						<h5>Install MT5 directly on your computer to access the platform’s complete functionality. Customise charts and layouts to suit your trading style.</h5>				
+						<h5>Install MT5 directly on your computer to access the platform's complete functionality. Customise charts and layouts to suit your trading style.</h5>
 						<div class="pt-5 banner_btn">											
-							<a href="#" class="btn btn-primary"><strong>DOWNLOAD MT5 FOR PC</strong></a>
-							<a href="#" class="btn btn-primary2"><strong>MT5 FOR MAC</strong></a>
+							<a href="https://download.terminal.free/cdn/web/kos.markets.limited/mt5/kosmarkets5setup.exe" class="btn btn-primary"><strong>DOWNLOAD MT5 FOR PC</strong></a>
 							
 						</div>
 					</div>
 				</div>
 			</div>
 			<div class="col-12">
-				<div class="index_bg row m-0 border-0 align-items-center">
+				<div class="index_bg row m-0 border-0 align-items-center mt5-download-card">
 					<div  class="col-sm-4 text-center">
 						<img src="images/index/MT5 Mobile.png">
 					</div>
-					<div class="col-sm-7">
+					<div class="col-sm-7 mt5-download-copy">
 						<h2 class="fwb mb-4">MT5 Mobile</h2>
 						<h5>Trade on the go with MT5 for Android and iOS. Download the app directly from the Play Store or App Store and manage your positions from any mobile device.</h5>				
 						<div class="pt-5 banner_btn">											
-							<a href="#" class=""><img src="images/index/play-store-btn-black.svg"></a>
-							<a href="#" class=""><img src="images/index/app-store-btn-black.svg"></a>
+							<a href="https://download.terminal.free/cdn/mobile/mt5/android?server=KOSMarkets-Server"><img src="images/index/play-store-btn-black.svg" alt="Download MT5 for Android"></a>
+							<a href="https://download.terminal.free/cdn/mobile/mt5/ios?server=KOSMarkets-Server"><img src="images/index/app-store-btn-black.svg" alt="Download MT5 for iOS"></a>
 							
 						</div>
 					</div>

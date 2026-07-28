@@ -224,7 +224,7 @@ a.bg-light:hover{background:#A59067!important;color:#fff;}
 .footer a:hover,.footer2 a:hover{color:#d10a0f;}
 .footer2 a{color:#333;font-size:13px; padding-right:15px;}
 .footer2 p{margin-bottom:12px;font-size:13px;}
-.footer2{color:#758089;font-size:12px;padding-top:10px;margin-bottom:0px;padding-left: 8px;    padding-right: 8px;}
+.footer2{color:#758089;font-size:12px;padding-top:10px;padding-bottom:46px;margin-bottom:0px;padding-left: 8px;    padding-right: 8px;}
 
 hr{background: #dddddd66 ;
     width: 100%;
@@ -276,8 +276,11 @@ hr{background: #dddddd66 ;
 
 .height_top{margin-top:100px;}
 /*首页*/
-.banner_01{text-align:left;position:relative; min-height:820px;background:url(../images/index/banner.png) no-repeat center;background-size:cover; background-color:#fff;color: #333;     padding-top: 7%;  }
+.banner_01{text-align:left;position:relative;min-height:820px;background:#f1f2f3;color:#333;padding-top:7%;overflow:hidden;}
 .banner_01_cont{padding-top:120px;padding-bottom:90px;position:relative;z-index:11;}
+.banner_01_mt5_visual{position:absolute;right:clamp(24px,7vw,150px);bottom:0;z-index:1;width:min(34vw,460px);height:min(78vh,700px);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:12px;}
+.banner_01_mt5_logo{width:min(78%,300px);height:auto;}
+.banner_01_mt5_mobile{width:100%;max-height:calc(100% - 70px);object-fit:contain;object-position:center bottom;}
 .text-gradient{background: linear-gradient(to right, #d1030b, #8f0e13);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;}
@@ -323,6 +326,18 @@ hr{background: #dddddd66 ;
 .index_bg3 h3{color:#333;font-size:20px;font-weight:700;}
 .index_bg3 h2{margin:0 auto 10px;color:#fff;font-size:18px;font-weight:700;text-align:center;line-height:50px;background:#d10a0f;border-radius:80px;display:inline-block;width:50px;height:50px;}
 .index_bg3 h6{color:#666;font-size:14px;margin-top:15px;}
+
+@media (min-width:768px){
+	.banner_btn > a.btn + a.btn{margin-left:18px;}
+	.home-metric-grid{align-items:stretch!important;}
+	.home-metric-grid > [class*="col-"]{display:flex;}
+	.home-metric-grid .index_bg{height:100%;margin-bottom:20px;width:100%;}
+	.pamm-process-heading{font-size:36px;line-height:1.2;}
+	.pamm_banner .pamm_cont h6,.pamm_banner .col-sm-4 > .text-center h6{font-size:15px;line-height:1.35;}
+	.pamm_banner .pamm_cont h4{font-size:25px;line-height:1.2;}
+	.pamm_banner .col-sm-4 > .text-center h3{font-size:28px;line-height:1.2;}
+	.pamm_banner .col-sm-4 > .text-center h5{font-size:18px;line-height:1.3;}
+}
 
 .market_hours_container {  box-shadow: 0 0 12px #00000029;  border-radius: 10px;  display: flex;  align-items: flex-start;
   background-color: #fff;  overflow: hidden;}
@@ -403,7 +418,8 @@ transition: transform .3s ease, box-shadow .3s ease;}
 padding: 8px 16px;font-size: 14px;font-weight: 500;text-align: center;background: none;
 color: #08aa54;border: 1px solid #08aa54;border-radius:50px;
 position: relative;overflow: hidden;transition: all .3s cubic-bezier(.4, 0, .2, 1);transform: translateY(0);}
-.table_tableCircle__s6wAo img{border-radius:10px;}
+.funding-methods .table_tableCircle__s6wAo{flex:0 0 60px;}
+.funding-methods .table_tableCircle__s6wAo img{border-radius:6px;display:block;height:100%;max-width:none!important;object-fit:contain;width:100%;}
 .table_tableIcon__KAFPb {    font-size: 20px;    margin-right: 8px;    color: #08aa54;    transition: transform .3s ease;}
 p.semibold {    font-weight: 500;}
 .table_tableBody__ZSPHy p{margin-bottom:0;}
@@ -460,7 +476,8 @@ line-height: 1.5;}
 .contact_fa h4{font-weight:700;margin-bottom:15px;}
 .contact_fa p{margin-bottom:0;}
 /* iPhone5/SE */
-	@media only screen and (min-device-width: 320px) and (max-device-width: 767px) {
+	@media only screen and (max-width: 767px) {
+	body{overflow-x:hidden;}
 	.phone_menu .dropdown .nav-link {color:#333;float: right;padding:0 15px;height: 60px;    line-height: 60px;}
 	.maket_header,.maket_header_01{padding-bottom:40px;padding-top:40px;}
     .row.m-0{margin-left:-7px!important;margin-right:-7px!important;}	
@@ -472,35 +489,212 @@ line-height: 1.5;}
 	.p-4 {    padding: 1rem!important;}
 	.pt-4{  padding-top: 1rem!important;}
 	.pt-5{padding-top: 1rem!important;}
-	p,h6,.h6{font-size:14px;}
- 	h4,.h4{font-size:17px;}	
-	.h3, h3 {    font-size: 20px;}
-	.h5, h5 {    font-size:16px;}
-	.h2, h2{font-size:24px;margin-bottom:10px;}
-	.h1, h1 {font-size: 28px!important;}
+	p,h6,.h6{font-size:14px;line-height:1.55;}
+	h4,.h4{font-size:17px;line-height:1.35;}
+	.h3, h3 {font-size:20px;line-height:1.3;}
+	.h5, h5 {font-size:16px;line-height:1.45;}
+	.h2, h2{font-size:24px;line-height:1.25;margin-bottom:12px;}
+	.h1, h1 {font-size:28px!important;line-height:1.15;}
+	h1,h2,h3,h4,h5,h6,p{overflow-wrap:anywhere;}
 	.f18{font-size:15px;}
 	.f45{font-size:25px;}
 	.f55{font-size:30px;}	
+	.banner_01_cont{padding:64px 0 40px;}
+	.banner_01_cont h1{font-size:32px!important;line-height:1.15;margin:18px 0;}
+	.banner_01_cont h2{font-size:28px;line-height:1.2;margin:16px 0;}
+	.text_h6{display:flex;flex-wrap:wrap;gap:6px;}
+	.text_h6 span{margin:0;}
 	img{max-width:100%!important;}
 	.img_w{max-width:80%!important;margin-bottom:20px;}
 	.img_w8{max-width:80%!important; left: 50%;   margin-left: -40%;    top: 10%;}
 	.logo_menu{min-width:180px;}
 	.logo,.header.mini .logo,.header.on .logo,.light-theme .logo{ height: 28px;   background-size: auto 100%;}
 	.header,.header.mini{height:60px;line-height:60px;}	
+	.mobile-footer{padding:44px 16px 12px;}
+	.mobile-footer-brand{display:inline-block;color:#111827;font-size:22px;font-weight:700;line-height:1.2;margin:0 0 28px;}
+	.mobile-footer-brand:hover{color:#d10a0f;}
+	.mobile-footer .row{margin-left:-8px!important;margin-right:-8px!important;}
+	.mobile-footer-group{padding:0 8px;margin-bottom:24px;}
+	.mobile-footer-group h5{color:#111827;font-size:15px;font-weight:700;line-height:1.3;margin:0 0 12px;padding:0;}
+	.mobile-footer-group a{color:#555;display:block;font-size:14px;line-height:1.45;margin-bottom:10px;}
+	.footer2{background:#f5f5f5;margin-bottom:0;padding:28px 16px 52px;}
 	.footer2 a{color:#333;font-size:14px;}
-	.footer2 p{font-size:12px;}
-	.footer2{padding-bottom:10px;margin-bottom:10px;}
+	.footer2 p{font-size:12px;line-height:1.65;margin-bottom:18px;}
 	.btn-primary{font-size:16px!important;padding:10px 40px;border-radius:50px; margin-bottom:10px;   top: 0px;    position: relative;}
 	.btn-primary2{font-size:16px!important;padding:10px 40px;border-radius:50px; margin-bottom:10px;   top: 0px;    position: relative;}
-	.banner_01{border-radius:15px;background: url(../images/index/banner_m.png) no-repeat center bottom;
-    background-size: 130%;    background-color: #f1f2f3;}
-	.instrument_banner{background:url(../images/index/instrument_banner_m.png) no-repeat center bottom;    background-size: 100%;   background-color: #f1f2f3;}
-	.specification_banner{background:url(../images/index/specification_banner_m.png) no-repeat center bottom;    background-size: 100%;   background-color: #f1f2f3;}
+	.homepage_banner{min-height:940px;border-radius:0;background:#f1f2f3;padding-top:0;}
+	.homepage_banner .banner_01_cont{padding-top:80px;padding-bottom:0;}
+	.homepage_banner .banner_01_mt5_visual{right:50%;bottom:36px;width:calc(100% - 32px);max-width:360px;height:390px;transform:translateX(50%);gap:0;}
+	.homepage_banner .banner_01_mt5_logo{display:none;}
+	.homepage_banner .banner_01_mt5_mobile{max-height:100%;}
+	.instrument_banner,.specification_banner{min-height:780px;padding-top:0;background-position:center bottom;background-size:65% auto;background-color:#f1f2f3;}
+	.instrument_banner{background-image:url(../images/index/instrument_banner_m.png);}
+	.specification_banner{background-image:url(../images/index/specification_banner_m.png);}
+	.instrument_banner .banner_01_cont,.specification_banner .banner_01_cont{padding-top:72px;}
+	.about_banner{min-height:0;padding:40px 0;}
+	.account_banner{min-height:380px;padding-top:40px;background-size:cover;}
+	.banner_btn{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;}
+	.banner_btn a{display:inline-flex;align-items:center;justify-content:center;margin:0;padding:10px 16px;min-height:44px;}
+	.banner_btn a:first-child:nth-last-child(2),.banner_btn a:nth-child(2):nth-last-child(1){flex:1 1 0;}
+	.banner_btn .btn-primary,.banner_btn .btn-primary2{padding:10px 12px;font-size:15px!important;white-space:nowrap;}
+	.account-comparison-row .banner_btn{margin-bottom:24px;}
+	.index_bg,.index_bg2,.index_bg3{border-radius:8px;}
+	.index_bg{padding:22px 16px;margin-bottom:14px;}
+	.index_bg2{padding:20px 16px;margin-bottom:14px;}
+	.home-metric-grid,.home-product-grid{justify-content:flex-start!important;}
+	.home-metric-grid.align-items-center{align-items:stretch!important;}
+	.home-metric-grid > [class*="col-"],.home-product-grid > [class*="col-"]{display:flex;margin-bottom:16px;padding-left:8px;padding-right:8px;}
+	.home-metric-grid > [class*="col-"]:last-child{margin-left:auto;margin-right:auto;}
+	.home-metric-grid .index_bg,.home-product-grid .index_bg2{height:100%;margin-bottom:0;width:100%;}
+	.home-metric-grid .index_bg{min-height:0;padding:20px 18px;}
+	.home-metric-grid .index_bg h4{min-height:52px;}
+	.home-metric-grid .index_bg h6{margin-top:10px;}
+	.home-product-grid .index_bg2{min-height:275px;}
+	.core-values-grid{align-items:stretch!important;}
+	.core-values-grid > [class*="col-"]{display:flex;margin-bottom:16px;padding-left:8px;padding-right:8px;}
+	.core-values-grid .index_bg2{height:100%;min-height:0;margin-bottom:0;width:100%;}
+	.index_bg3{min-height:0;padding:24px 18px;margin-bottom:14px;}
+	.index_bg3_line{display:none;}
 	.realtime_table_chage_box{display:block;}
-	.index_bg2{padding:30px 20px;}
-	.banner_btn {margin-bottom:30px;}
-	.banner_btn a{margin-bottom:10px; display:inline-block;}
-	.index_bg2 h3{font-size:18px;}
+	.realtime_table_chage_box .text_wrapper,.realtime_table_chage_box .table_wrapper_div{width:100%;margin-top:0;}
+	.realtime_table_chage_box .table_title{margin:24px 0 12px;font-size:18px;text-align:left;}
+	.realtime_table_chage_box .table_info{margin-top:16px;}
+	.realtime_table_chage_box .table_info p{padding:0;}
+	.market_hours_left p{min-width:132px;padding:14px 12px;font-size:14px;}
+	.box_content{padding:24px 0 0 0;}
+	.market_hours_right table th,.market_hours_right table td{padding:14px 10px;font-size:13px;}
+	.instrument-market-container{border:1px solid #e5e7eb;border-radius:8px;box-shadow:none;}
+	.instrument-market-container .market_hours_left{max-width:100%;}
+	.instrument-market-container .market_hours_left .market_hours_left_text{gap:8px;margin:0;overflow-x:auto;padding:12px;scrollbar-width:none;}
+	.instrument-market-container .market_hours_left .market_hours_left_text::-webkit-scrollbar{display:none;}
+	.instrument-market-container .market_hours_left p{background:#f5f5f5;border:1px solid #e5e7eb;border-radius:6px;flex:0 0 auto;min-width:0;padding:10px 16px;white-space:nowrap;}
+	.instrument-market-container .market_hours_left .leftText_selected{background:#d10a0f;border-color:#d10a0f;color:#fff;font-weight:700;}
+	.instrument-market-container .market_hours_left .leftText_selected::after{display:none;}
+	.instrument-market-container .market_hours_right{border-left:0;border-top:1px solid #e5e7eb;max-width:100%;text-align:left;}
+	.instrument-market-container .box_content{padding:20px 16px 24px;}
+	.instrument-market-container .realtime_table_chage_box .text_wrapper{margin:0 0 24px;text-align:left;}
+	.instrument-market-container .text_wrapper h3{font-size:24px;line-height:1.2;margin:0 0 12px;}
+	.instrument-market-container .text_info{font-size:15px;line-height:1.55;margin:0;}
+	.instrument-market-container .table_title{font-size:18px;margin:0 0 12px;text-align:left;}
+	.instrument-market-container .table_wrapper{overflow:visible;}
+	.instrument-market-container .table_box{table-layout:fixed;width:100%;}
+	.instrument-market-container .table_box th,.instrument-market-container .table_box td{font-size:13px;padding:13px 6px;text-align:center;vertical-align:middle;}
+	.instrument-market-container .table_box th:first-child,.instrument-market-container .table_box td:first-child{padding-left:8px;text-align:left;width:28%;}
+	.instrument-market-container .table_box th:nth-child(2),.instrument-market-container .table_box td:nth-child(2),.instrument-market-container .table_box th:nth-child(3),.instrument-market-container .table_box td:nth-child(3){width:23%;}
+	.instrument-market-container .table_box th:last-child,.instrument-market-container .table_box td:last-child{width:26%;}
+	.instrument-market-container .trade_link{align-items:center;display:inline-flex;font-size:12px;justify-content:center;min-height:36px;padding:8px 10px;}
+	.instrument-market-container .table_info{margin-top:14px;}
+	.instrument-market-container .table_info p{font-size:12px;line-height:1.5;padding:0;}
+	@media (max-width:359px){
+		.instrument-market-container .box_content{padding:18px 10px 20px;}
+		.instrument-market-container .table_box th,.instrument-market-container .table_box td{font-size:11px;padding:11px 1px;}
+		.instrument-market-container .table_box th:first-child,.instrument-market-container .table_box td:first-child{padding-left:4px;width:26%;}
+		.instrument-market-container .table_box th:nth-child(2),.instrument-market-container .table_box td:nth-child(2),.instrument-market-container .table_box th:nth-child(3),.instrument-market-container .table_box td:nth-child(3){width:25%;}
+		.instrument-market-container .table_box th:last-child,.instrument-market-container .table_box td:last-child{width:24%;}
+		.instrument-market-container .trade_link{font-size:10px;min-height:32px;padding:6px;}
+	}
+	.table_tableContainer__IWTvn{padding:16px;border-radius:8px;}
+	.table_tableHead__wBKLa,.table_tableBody__ZSPHy{font-size:13px;}
+	.table_tableHead__wBKLa th{padding-bottom:12px;}
+	.table_tableBody__ZSPHy td{padding-top:12px;padding-bottom:12px;}
+	.specification-tabs{margin-bottom:24px!important;}
+	.specification-tables{margin-left:-18px;margin-right:-18px;}
+	.specification-tables .table_tableContainer__IWTvn{padding:8px;}
+	.specification-tables .table-responsive{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+	.specification-tables table{min-width:680px;table-layout:fixed;}
+	.specification-tables .table_tableHead__wBKLa{font-size:12px;font-weight:600;}
+	.specification-tables .table_tableHead__wBKLa th{line-height:1.35;padding:0 5px 8px;vertical-align:middle;white-space:normal;}
+	.specification-tables .table_tableBody__ZSPHy.table-small td{font-size:13px;line-height:1.35;padding:10px 5px;vertical-align:middle;}
+	.specification-tables .table_tableBody__ZSPHy td:first-child{font-weight:600;}
+	.table_tableCircle__s6wAo{width:48px;height:48px;margin-right:10px;}
+	.funding-methods .table_tableCircle__s6wAo{flex:0 0 48px;width:48px;}
+	.funding-methods .table-responsive{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+	.funding-methods table{min-width:840px;table-layout:fixed;}
+	.funding-methods .table_tableHead__wBKLa th,.funding-methods .table_tableBody__ZSPHy td{vertical-align:middle;}
+	.funding-methods .table_tableHead__wBKLa th:first-child,.funding-methods .table_tableBody__ZSPHy td:first-child{padding-left:12px;text-align:left;width:250px;}
+	.funding-methods .table_tableHead__wBKLa th:nth-child(2),.funding-methods .table_tableBody__ZSPHy td:nth-child(2){text-align:center;width:80px;}
+	.funding-methods .table_tableHead__wBKLa th:nth-child(3),.funding-methods .table_tableBody__ZSPHy td:nth-child(3){text-align:center;width:130px;}
+	.funding-methods .table_tableHead__wBKLa th:nth-child(4),.funding-methods .table_tableBody__ZSPHy td:nth-child(4){text-align:center;width:110px;}
+	.funding-methods .table_tableHead__wBKLa th:nth-child(5),.funding-methods .table_tableBody__ZSPHy td:nth-child(5){text-align:center;width:150px;}
+	.funding-methods .table_tableHead__wBKLa th:nth-child(6),.funding-methods .table_tableBody__ZSPHy td:nth-child(6){text-align:center;width:120px;}
+	.funding-methods .table_tableBody__ZSPHy td:first-child .d-flex{align-items:center!important;min-height:48px;}
+	.funding-methods .table_tableBody__ZSPHy td:first-child p{line-height:1.35;text-align:left;}
+	.account-comparison-table .table_wrapper{overflow:visible;}
+	.account-comparison-table table{display:block;min-width:0;table-layout:fixed;width:100%;}
+	.account-comparison-table table thead,.account-comparison-table table tbody{display:block;width:100%;}
+	.account-comparison-table table tr{display:grid;grid-template-columns:1.1fr 1fr 1fr;width:100%;}
+	.account-comparison-table .table_wrapper td,.account-comparison-table .table_wrapper th{align-items:center;box-sizing:border-box;display:flex;font-size:12px;justify-content:center;line-height:1.4;min-width:0;overflow-wrap:anywhere;padding:13px 8px;text-align:center;width:auto!important;}
+	.account-comparison-table .table_wrapper thead th{background:#fff;color:#333;font-size:13px;font-weight:700;}
+	.account-comparison-table .table_wrapper td:first-child,.account-comparison-table .table_wrapper th:first-child{font-weight:700;justify-content:flex-start;text-align:left;}
+	.contact_fa .col-sm-3{align-items:center;display:flex;flex-direction:column;padding-left:0!important;padding-right:0!important;text-align:center;}
+	.contact_fa .border-right{border-right:0!important;border-bottom:1px solid #e9e9e9;padding:0 0 24px!important;margin-bottom:24px;}
+	.contact_fa p{max-width:100%;}
+	.contact_fa .col-sm-3:last-child{border-bottom:0;margin-bottom:0;}
+	.economic-calendar-hero .banner_01_cont{padding:44px 16px 36px;}
+	.economic-calendar-hero .banner_01_cont p{font-size:16px;line-height:1.55;margin:0 auto;max-width:34rem;overflow-wrap:anywhere;}
+	.economic-calendar-faq-heading{text-align:center;}
+	.economic-calendar-faq .card-header .btn-link{align-items:center;display:flex;font-size:17px;justify-content:center;line-height:1.35;min-height:76px;padding:20px 56px;position:relative;text-align:center;width:100%;}
+	.economic-calendar-faq.guide_card .card-header .btn-link::after{right:20px;top:50%;transform:translateY(-50%);}
+	.economic-calendar-faq .card-body{padding:0 20px 28px;}
+	.economic-calendar-faq .card-body p,.economic-calendar-faq .card-body li{font-size:16px;line-height:1.55;overflow-wrap:anywhere;}
+	.economic-calendar-faq .card-body p{margin:0 0 16px;}
+	.economic-calendar-faq .card-body ul{margin:0;padding-left:24px;}
+	.economic-calendar-faq .card-body li{margin-left:0;}
+	.economic-calendar-faq .card-body li + li{margin-top:8px;}
+	.economic-calendar-contact{padding:0 16px;text-align:center;}
+	.mt5-management-section .banner_01_cont{padding:36px 16px 18px;text-align:center;}
+	.mt5-management-section .text_h6{justify-content:center;}
+	.mt5-management-section .banner_01_cont h2{font-size:28px;line-height:1.25;margin:14px 0;overflow-wrap:anywhere;}
+	.mt5-management-options{margin:0;padding:0;}
+	.mt5-management-options li{padding:20px;text-align:center;}
+	.mt5-management-options li h4{font-size:18px;line-height:1.3;}
+	.mt5-management-options li .app_account{font-size:15px;line-height:1.55;overflow-wrap:anywhere;}
+	.mt5-management-action{justify-content:center;margin:24px 0 0;text-align:center;}
+	.mt5-management-action a{flex:0 0 auto;}
+	.mt5-management-visual{margin-top:32px;}
+	.mt5-management-visual img{display:block;margin:0 auto;}
+	.mt5-powerful-intro{padding-left:16px;padding-right:16px;}
+	.mt5-powerful-intro h2{font-size:22px;line-height:1.3;padding-bottom:16px!important;padding-top:24px!important;overflow-wrap:anywhere;}
+	@media (min-width:360px){.mt5-powerful-intro h2{white-space:nowrap;}}
+	.mt5-powerful-intro h5{font-size:15px;line-height:1.55;margin:0 auto;overflow-wrap:anywhere;}
+	.mt5-feature-grid{align-items:stretch!important;}
+	.mt5-feature-grid > [class*="col-"]{display:flex;margin-bottom:16px;padding-left:8px;padding-right:8px;}
+	.mt5-feature-grid .mt5-feature-card{height:100%;margin-bottom:0;min-height:0;padding:20px 14px;width:100%;}
+	.mt5-feature-card > img{height:72px;object-fit:contain;width:72px;}
+	.mt5-feature-card h4{font-size:17px;line-height:1.35;margin:14px 0 10px;}
+	.mt5-feature-card h6{font-size:14px;line-height:1.5;margin-top:0;overflow-wrap:anywhere;}
+	.mt5-started-intro{padding-left:16px;padding-right:16px;}
+	.mt5-started-intro h5{font-size:16px;line-height:1.5;overflow-wrap:anywhere;}
+	.mt5-started-intro h6{font-size:15px;line-height:1.55;overflow-wrap:anywhere;}
+	.mt5-download-card{text-align:center;}
+	.mt5-download-copy{padding-top:12px;text-align:center;}
+	.mt5-download-copy h2{font-size:26px;line-height:1.25;margin-bottom:14px!important;overflow-wrap:anywhere;}
+	.mt5-download-copy h5{font-size:15px;line-height:1.55;margin:0 auto;max-width:34rem;overflow-wrap:anywhere;}
+	.mt5-download-copy .banner_btn{justify-content:center;margin:24px 0 0;padding-top:0!important;}
+	.mt5-download-copy .banner_btn a{flex:0 0 auto;}
+	.contact-enquiry-card{align-items:center;display:flex;flex-direction:column;text-align:center;}
+	.contact-enquiry-card .fa{margin-bottom:16px;}
+	.contact-enquiry-card h4{font-size:20px;line-height:1.3;margin:0 0 12px;}
+	.contact-enquiry-card h6{font-size:15px;line-height:1.55;margin:0;max-width:34rem;overflow-wrap:anywhere;}
+	.contact-message-form .row{margin-left:-8px;margin-right:-8px;}
+	.contact-message-form .row > .col{padding-left:8px;padding-right:8px;}
+	.contact-message-form .form-group{margin-left:0;margin-right:0;}
+	.contact-message-form .form-control{box-sizing:border-box;width:100%;}
+	.pamm-intro-copy{text-align:center;}
+	.pamm-intro-section .banner_01_cont{padding:36px 16px 16px;}
+	.pamm-intro-copy .banner_01_cont h2{font-size:28px;line-height:1.25;margin:0 0 18px;overflow-wrap:anywhere;}
+	.pamm-intro-copy .banner_01_cont h6{font-size:15px;line-height:1.55;overflow-wrap:anywhere;}
+	.pamm-intro-action{justify-content:center;margin:24px 0 32px;}
+	.pamm-intro-action a{flex:0 0 auto;}
+	.pamm-intro-image{margin-top:8px;}
+	.pamm-benefits-heading{padding-left:16px;padding-right:16px;}
+	.pamm-benefits-heading h2{font-size:24px;line-height:1.3;padding-bottom:16px!important;padding-top:24px!important;overflow-wrap:anywhere;}
+	.pamm_banner{min-height:0;padding-bottom:48px;padding-top:48px;}
+	.pamm_banner h2{font-size:22px;line-height:1.3;}
+	.pamm_banner .pamm_cont h6,.pamm_banner .col-sm-4 > .text-center h6{font-size:13px;line-height:1.35;}
+	.pamm_banner .pamm_cont h4{font-size:16px;line-height:1.3;margin-bottom:8px!important;}
+	.pamm_banner .col-sm-4 > .text-center h3{font-size:18px;line-height:1.3;}
+	.pamm_banner .col-sm-4 > .text-center h5{font-size:15px;line-height:1.3;margin-bottom:12px!important;}
 	.index_support{padding-top:50px;}
 	}
 

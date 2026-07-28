@@ -1,7 +1,7 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 
@@ -78,7 +78,7 @@
 				  
 				  <div class="form-group form-check">
 					<input type="checkbox" class="form-check-input" id="exampleCheck1">
-					<label class="form-check-label" for="exampleCheck1">By signing up, I agree to EMCTrading's Customer Agreement</label>
+					<label class="form-check-label" for="exampleCheck1">By signing up, I agree to KOS Markets's Customer Agreement</label>
 				  </div>
 				  <button type="submit" class="btn btn-primary w-100 mt-4 mb-4">Open a Demo Account</button>
 				</form>
@@ -90,7 +90,7 @@
 		<div class="row m-0  justify-content-center  position-relative">
 			<div class="col-sm-12 text-center">
 				<h2 class="fwb mb-3">Begin Trading in Four Easy Steps</h2>	
-				<h6 class="mb-5">Trade alongside thousands globally and discover the EMC Trading advantage</h6>	
+				<h6 class="mb-5">Trade alongside thousands globally and discover the KOS Markets advantage</h6>
 				
 			</div>
 			<div class="index_bg3_line"></div>
@@ -124,8 +124,8 @@
 			</div>
 			<div class="col-12 text-center">
 				<div class="pt-5 banner_btn">											
-					<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-					<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 					
 				</div>
 			</div>

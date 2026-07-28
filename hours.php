@@ -1,12 +1,12 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 
 <!-- banner -->
-		<div class="container-fluid p-0"   style="background: linear-gradient(180deg, #f3f3f4eb -6.02%, #fff 112.56%);">
+		<div class="container-fluid p-0 economic-calendar-hero"   style="background: linear-gradient(180deg, #f3f3f4eb -6.02%, #fff 112.56%);">
 		  <div class="text-center pt-5  position-relative">
 			<div class="container">
 				<div class="row">
@@ -39,11 +39,11 @@
 <div class="container-fluid  maket_header" style="background: linear-gradient(180deg, #f3f3f47a  -6.02%, #fff 112.56%);">
 	<div class="container p-0">
 		<div class="row justify-content-center align-items-center pb16">
-			<div class="col-sm-12">				
+			<div class="col-sm-12 economic-calendar-faq-heading">
 				<h2 class="fwb pb-5">Economic Calender FAQs</h2>
 			</div>
 			<div class="col-12">
-				<div class="accordion guide_card" id="accordionExample2">
+				<div class="accordion guide_card economic-calendar-faq" id="accordionExample2">
 					
 					<div class="card">
 						<div class="card-header" id="help_h_02_04">
@@ -127,7 +127,7 @@
 						</div>
 					</div>
 					
-					<p class="mt-5">If you have more questions visit Contact Page</p>
+					<p class="mt-5 economic-calendar-contact">If you have more questions visit Contact Page</p>
 					
 				</div>
 			</div>
@@ -138,7 +138,7 @@
 		<div class="row m-0  justify-content-center  position-relative">
 			<div class="col-sm-12 text-center">
 				<h2 class="fwb mb-3">Begin Trading in Four Easy Steps</h2>	
-				<h6 class="mb-5">Trade alongside thousands globally and discover the EMC Trading advantage</h6>	
+				<h6 class="mb-5">Trade alongside thousands globally and discover the KOS Markets advantage</h6>
 				
 			</div>
 			<div class="index_bg3_line"></div>
@@ -172,8 +172,8 @@
 			</div>
 			<div class="col-12 text-center">
 				<div class="pt-5 banner_btn">											
-					<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-					<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 					
 				</div>
 			</div>
@@ -184,7 +184,7 @@
 		<div class="row m-0  justify-content-center  position-relative">
 			<div class="col-sm-12 text-center">
 				<h2 class="fwb mb-3">Our Payment Methods</h2>	
-				<h6 class="mb-5">At EMCTrading, we prioritize your convenience and flexibility. Explore our diverse range of payment methods tailored to meet your needs.</h6>	
+				<h6 class="mb-5">At KOS Markets, we prioritize your convenience and flexibility. Explore our diverse range of payment methods tailored to meet your needs.</h6>
 				
 			</div>
 			<div class="col-12 text-center">

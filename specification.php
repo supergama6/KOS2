@@ -1,7 +1,7 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 
@@ -16,8 +16,8 @@
 								<h1 class="fwb">Where your money <span class="text-gradient">works </span></h1>
 								<h5 class=" mb-4">Investments, Trading, and Savings solutions — all in one intuitive app.</h5>
 								<div class="pt-2 pb-4 banner_btn">											
-									<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-									<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 									
 								</div>
 							</div>
@@ -40,7 +40,7 @@
 				
 			</div>
 			<div class="col-12 text-center">
-				<ul class="nav nav-pills  mb-5" id="pills-tab" role="tablist">
+				<ul class="nav nav-pills mb-5 specification-tabs" id="pills-tab" role="tablist">
 				  <li class="nav-item" role="presentation">
 					<button class="nav-link active" id="pills-home-tab" data-toggle="pill" data-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">Cent Account</button>
 				  </li>
@@ -48,7 +48,7 @@
 					<button class="nav-link" id="pills-profile-tab" data-toggle="pill" data-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">Pro Account</button>
 				  </li>
 				</ul>
-				<div class="tab-content" id="pills-tabContent">
+				<div class="tab-content specification-tables" id="pills-tabContent">
 				  <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab">
 					<div class="table_tableContainer__IWTvn"><div class="table-responsive"><table class="table"><thead class="table_tableHead__wBKLa table-center"><tr><th>Symbol</th><th>Minimum Spread</th><th>Contract Size<br>/lot</th><th>Required Margin<br>1:100 Leverage</th><th>Required Margin<br>1:1000 Leverage</th></tr></thead><tbody class="table_tableBody__ZSPHy table-center table-small table-border"><tr class="fw-table-row-hover"><td>EURUSD</td><td>1 pip</td><td>100000</td><td>1000 EUR</td><td>100 EUR</td></tr><tr class="fw-table-row-hover"><td>GBPUSD</td><td>1 pip</td><td>100000</td><td>1000 GBP</td><td>100 GBP</td></tr><tr class="fw-table-row-hover"><td>USDJPY</td><td>1 pip</td><td>100000</td><td>1000 USD</td><td>100 USD</td></tr><tr class="fw-table-row-hover"><td>USDCAD</td><td>1 pip</td><td>100000</td><td>1000 USD</td><td>100 USD</td></tr><tr class="fw-table-row-hover"><td>USDCHF</td><td>1 pip</td><td>100000</td><td>1000 USD</td><td>100 USD</td></tr><tr class="fw-table-row-hover"><td>AUDUSD</td><td>1 pip</td><td>100000</td><td>1000 AUD</td><td>100 AUD</td></tr><tr class="fw-table-row-hover"><td>AUDJPY</td><td>1 pip</td><td>100000</td><td>1000 AUD</td><td>100 AUD</td></tr><tr class="fw-table-row-hover"><td>AUDJPY</td><td>1 pip</td><td>100000</td><td>1000 AUD</td><td>100 AUD</td></tr><tr class="fw-table-row-hover"><td>CHFJPY</td><td>1 pip</td><td>100000</td><td>1000 CHF</td><td>100 CHF</td></tr><tr class="fw-table-row-hover"><td>NZDUSD</td><td>1 pip</td><td>100000</td><td>1000 NZD</td><td>100 NZD</td></tr><tr class="fw-table-row-hover"><td>EURJPY</td><td>1 pip</td><td>100000</td><td>1000 EUR</td><td>100 EUR</td></tr><tr class="fw-table-row-hover"><td>EURGBP</td><td>1 pip</td><td>100000</td><td>1000 EUR</td><td>100 EUR</td></tr><tr class="fw-table-row-hover"><td>EURGBP</td><td>1 pip</td><td>100000</td><td>1000 EUR</td><td>100 EUR</td></tr><tr class="fw-table-row-hover"><td>EURCHF</td><td>1 pip</td><td>100000</td><td>1000 EUR</td><td>100 EUR</td></tr><tr class="fw-table-row-hover"><td>EURAUD</td><td>1 pip</td><td>100000</td><td>1000 EUR</td><td>100 EUR</td></tr><tr class="fw-table-row-hover"><td>EURCAD</td><td>1 pip</td><td>100000</td><td>1000 EUR</td><td>100 EUR</td></tr><tr class="fw-table-row-hover"><td>GBPJPY</td><td>1 pip</td><td>100000</td><td>1000 GBP</td><td>100 GBP</td></tr><tr class="fw-table-row-hover"><td>GBPCAD</td><td>1 pip</td><td>100000</td><td>1000 GBP</td><td>100 GBP</td></tr><tr class="fw-table-row-hover"><td>GBPAUD</td><td>1 pip</td><td>100000</td><td>1000 GBP</td><td>100 GBP</td></tr><tr class="fw-table-row-hover"><td>GBPCHF</td><td>1 pip</td><td>100000</td><td>1000 GBP</td><td>100 GBP</td></tr><tr class="fw-table-row-hover"><td>GBPNZD</td><td>1 pip</td><td>100000</td><td>1000 GBP</td><td>100 GBP</td></tr><tr class="fw-table-row-hover"><td>XAGUSD</td><td>USD 0.2</td><td>1000 OZ</td><td>1000*XAGUSD Rate*1%</td><td>1000*XAGUSD Rate*1%</td></tr><tr class="fw-table-row-hover last-row"><td>XAUUSD</td><td>USD 0.1</td><td>100 OZ</td><td>100*XAUUSD Rate*1%</td><td>100*XAUUSD Rate*0.1%</td></tr></tbody></table></div></div>
 				  </div>
@@ -65,7 +65,7 @@
 		<div class="row m-0 maket_header align-items-center justify-content-center">
 			<div class="col-sm-12 text-center">
 				<h5 class="fwb mb-3">Please refer to the Product Specification section inside the trading platform for the most current and detailed product information.</h5>	
-				<h6 class="mb-2">*Indicative Spreads: The spreads displayed represent the average spreads derived from EMCTrading’s tradable prices between 1 January 2025 and 31 December 2025. Spreads may vary at any time and may be subject to delays. These figures are provided for informational purposes only. EMCTrading is not liable for any errors, omissions, delays, or actions taken based on this information.</h6>	
+				<h6 class="mb-2">*Indicative Spreads: The spreads displayed represent the average spreads derived from KOS Markets' tradable prices between 1 January 2025 and 31 December 2025. Spreads may vary at any time and may be subject to delays. These figures are provided for informational purposes only. KOS Markets is not liable for any errors, omissions, delays, or actions taken based on this information.</h6>
 				<h6 class="mb-2">** Not applicable to US stocks</h6>
 			</div>
 			

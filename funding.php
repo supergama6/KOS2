@@ -1,7 +1,7 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 
@@ -37,7 +37,7 @@
 					<button class="nav-link" id="pills-profile-tab" data-toggle="pill" data-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">Withdrawals</button>
 				  </li>
 				</ul>
-				<div class="tab-content" id="pills-tabContent">
+				<div class="tab-content funding-methods" id="pills-tabContent">
 				  <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab">
 					<div class="table_tableContainer__IWTvn"  style="background:#fff;"><div class="table-responsive"><table class="table"><thead class="table_tableHead__wBKLa"><tr><th>Deposit Method</th><th>Currency</th><th>Minimum Amount</th><th>Fee</th><th>Processing Time</th><th class="text-end">Action</th></tr></thead><tbody class="table_tableBody__ZSPHy"><tr class="fw-table-row-hover "><td><div class="d-flex align-items-center"><div class="table_tableCircle__s6wAo"><img alt="Bank Transfer" loading="lazy" width="60" height="60" decoding="async" data-nimg="1" src="/images/deposit/wire-transfer.webp" style="color: transparent;"></div><p class="semibold">Bank Transfer</p></div></td><td>USD</td><td>$100</td><td>Bank fees may apply</td><td><div class="d-flex align-items-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="1em" height="1em" fill="currentColor" class="bi bi-clock table_tableIcon__KAFPb"><path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"></path><path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"></path></svg><span>24 hours</span></div></td><td class="text-end"><button class="table_tableButton__20jG3 rounded-full">Deposit</button></td></tr><tr class="fw-table-row-hover "><td><div class="d-flex align-items-center"><div class="table_tableCircle__s6wAo"><img alt="QRIS" loading="lazy" width="60" height="60" decoding="async" data-nimg="1" src="/images/deposit/qris.webp" style="color: transparent;"></div><p class="semibold">QRIS</p></div></td><td>IDR</td><td>IDR 100,000</td><td>No fee</td><td><div class="d-flex align-items-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="1em" height="1em" fill="currentColor" class="bi bi-clock table_tableIcon__KAFPb"><path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"></path><path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"></path></svg><span>Few minutes</span></div></td><td class="text-end"><button class="table_tableButton__20jG3 rounded-full">Deposit</button></td></tr><tr class="fw-table-row-hover "><td><div class="d-flex align-items-center"><div class="table_tableCircle__s6wAo"><img alt="Internet Banking
 (Indonesian Local Bank)" loading="lazy" width="60" height="60" decoding="async" data-nimg="1" src="/images/deposit/internet-banking.webp" style="color: transparent;"></div><p class="semibold">Internet Banking<br>(Indonesian Local Bank)</p></div></td><td>IDR</td><td>$10</td><td>No fee</td><td><div class="d-flex align-items-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="1em" height="1em" fill="currentColor" class="bi bi-clock table_tableIcon__KAFPb"><path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"></path><path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"></path></svg><span>Few minutes</span></div></td><td class="text-end"><button class="table_tableButton__20jG3 rounded-full">Deposit</button></td></tr><tr class="fw-table-row-hover "><td><div class="d-flex align-items-center"><div class="table_tableCircle__s6wAo"><img alt="Virtual Account

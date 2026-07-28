@@ -1,7 +1,7 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 
@@ -16,8 +16,8 @@
 								<h5 class=" mb-2">Benefit from market opportunities without having to trade yourself</h5>
 								<h6 class=" mb-4">A PAMM account offers a unique way for investors to earn returns without direct involvement in trading. Your capital is allocated to skilled portfolio managers who handle all aspects of trading on your behalf.</h6>
 								<div class="pt-2 pb-4 banner_btn">											
-									<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-									<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 									
 								</div>
 							</div>
@@ -33,25 +33,25 @@
 		 
 <!-- banner end -->
 	<div class="container-fluid" style="background:#fff;">
-	<div class="container maket_header pb-0">
+	<div class="container maket_header pb-0 pamm-intro-section">
 		
 		<div class="row justify-content-center align-items-end">
-			<div class="col-sm-5 ">
+			<div class="col-sm-5 pamm-intro-copy">
 				<div class="banner_01_cont pb-2 pt-2">
 					<div class="banner_cont">										
 						<h2 class="fwb">What is a <span class="text-gradient">PAMM</span>?</h2>	
-						<h6 class="fwb mb-3 mt-3">EMCTrading PAMM (Percentage Allocation Module Manager) system enables you to earn a share of a manager’s strategy performance.</h6>	
+						<h6 class="fwb mb-3 mt-3">KOS Markets PAMM (Percentage Allocation Module Manager) system enables you to earn a share of a manager's strategy performance.</h6>
 						<h6 class="f14">You select the PAMM account you want to connect to, and everything else is managed for you. In a PAMM setup, professional traders execute strategies across multiple markets while you simply track the progress of your investment.</h6>	
 						
 					</div>
 				</div>
 				
-				<div class="pt-3 banner_btn mb-5">											
-					<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
+				<div class="pt-3 banner_btn mb-5 pamm-intro-action">
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
 					
 				</div>
 			</div>
-			<div class="col-sm-7 text-center">
+			<div class="col-sm-7 text-center pamm-intro-image">
 				 <img src="/images/index/pamm-detail-img.webp" width="">
 			</div>
 			
@@ -59,10 +59,10 @@
 	</div>
 </div>
 
-<div class="container-fluid maket_header"style="background:#f5f5f5;">
+<div class="container-fluid maket_header pamm-benefits-section"style="background:#f5f5f5;">
 	<div class="container p-0">
 		<div class="row justify-content-center align-items-center pb16">
-			<div class="col-sm-9 text-center pb-5">
+			<div class="col-sm-9 text-center pb-5 pamm-benefits-heading">
 				<h2 class="fwb pt-4 pb-4">Benefits of connecting to  <span class="text-gradient">a PAMM account</span></h2>
 			</div>
 		</div>
@@ -96,7 +96,7 @@
 	<div class="container p-0">
 		<div class="row justify-content-center align-items-center">
 			<div class="col-sm-9 text-center pb-5">
-				<h2 class="fwb pb-4">How a PAMM account works</h2>
+				<h2 class="fwb pb-4 pamm-process-heading">How a PAMM account works</h2>
 			</div>
 		</div>
 		<div class="row justify-content-center align-items-center ">
@@ -146,7 +146,7 @@
 		<div class="row m-0  justify-content-center  position-relative">
 			<div class="col-sm-12 text-center">
 				<h2 class="fwb mb-3">Begin Trading in Four Easy Steps</h2>	
-				<h6 class="mb-5">Trade alongside thousands globally and discover the EMC Trading advantage</h6>	
+				<h6 class="mb-5">Trade alongside thousands globally and discover the KOS Markets advantage</h6>
 				
 			</div>
 			<div class="index_bg3_line"></div>
@@ -180,8 +180,8 @@
 			</div>
 			<div class="col-12 text-center">
 				<div class="pt-5 banner_btn">											
-					<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-					<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 					
 				</div>
 			</div>

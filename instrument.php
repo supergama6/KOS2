@@ -1,7 +1,7 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 
@@ -15,8 +15,8 @@
 								<h1 class="fwb">Where your money <span class="text-gradient">works </span></h1>
 								<h5 class=" mb-4">Investments, Trading, and Savings solutions — all in one intuitive app.</h5>
 								<div class="pt-2 pb-4 banner_btn">											
-									<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-									<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 									
 								</div>
 							</div>
@@ -39,7 +39,7 @@
 				
 			</div>
 			<div class="col-12">
-				<div class="market_hours_container">
+				<div class="market_hours_container instrument-market-container">
                         <div class="market_hours_left">
                             <div class="market_hours_left_text table_selecct tit_change">
 								<p class="leftText_selected">Indices</p>
@@ -56,7 +56,7 @@
                                         <div class="realtime_table_chage_box ">
                                             <div class="text_wrapper">
                                                 <h3>Trade <strong>Indices</strong></h3>
-<p class="text_info">Track and participate in the world’s top stock indices, from the S&P 500 to the GER40. Index CFDs let you follow economic and sector performance from one powerful platform.</p>                                            </div>
+<p class="text_info">Track and participate in the world's top stock indices, from the S&P 500 to the GER40. Index CFDs let you follow economic and sector performance from one powerful platform.</p>                                            </div>
                                             <div class="table_wrapper_div">
                                                 <p class="table_title"><strong>Indices live prices</strong></p>
                                                 <div class="table_wrapper">
@@ -187,7 +187,7 @@
                                         <div class="realtime_table_chage_box ">
                                             <div class="text_wrapper">
                                                 <h3>Trade <strong>Forex</strong></h3>
-<p class="text_info">Trade CFDs on more than 45 currency pairs across majors, minors, and exotics. Experience deep liquidity and flexible 24/5 trading hours through the EMCTrading platform.</p>                                            </div>
+<p class="text_info">Trade CFDs on more than 45 currency pairs across majors, minors, and exotics. Experience deep liquidity and flexible 24/5 trading hours through the KOS Markets platform.</p>                                            </div>
                                             <div class="table_wrapper_div">
                                                 <p class="table_title"><strong>Forex live prices</strong></p>
                                                 <div class="table_wrapper">
@@ -496,7 +496,7 @@
 		<div class="row m-0  justify-content-center  position-relative">
 			<div class="col-sm-12 text-center">
 				<h2 class="fwb mb-3">Begin Trading in Four Easy Steps</h2>	
-				<h6 class="mb-5">Trade alongside thousands globally and discover the EMC Trading advantage</h6>	
+				<h6 class="mb-5">Trade alongside thousands globally and discover the KOS Markets advantage</h6>
 				
 			</div>
 			<div class="index_bg3_line"></div>
@@ -530,8 +530,8 @@
 			</div>
 			<div class="col-12 text-center">
 				<div class="pt-5 banner_btn">											
-					<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-					<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 					
 				</div>
 			</div>

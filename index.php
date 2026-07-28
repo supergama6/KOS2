@@ -1,13 +1,13 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 
 <!-- banner -->
 		
-			<div class="banner_01 container-fluid">
+			<div class="banner_01 homepage_banner container-fluid">
 				<div class="container ">
 					<div class="row">
 						<div class="col-sm-6 banner_01_cont">
@@ -16,11 +16,15 @@
 								<h1 class="fwb">You can trade <span class="text-gradient">Anywhere </span></h1>
 								<h5 class=" mb-4">Investments, Trading, and Savings solutions — all in one intuitive app.</h5>
 								<div class="pt-2 pb-4 banner_btn">											
-									<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-									<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+									<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 									
 								</div>
 							</div>
+						</div>
+						<div class="banner_01_mt5_visual">
+							<img class="banner_01_mt5_logo" src="images/index/mt5.webp" alt="MetaTrader 5">
+							<img class="banner_01_mt5_mobile" src="images/index/MT5 Mobile.png" alt="MetaTrader 5 mobile trading app">
 						</div>
 						
 					</div>
@@ -30,7 +34,7 @@
 <!-- banner end -->
 	
 	<div class="container">
-		<div class="row m-0 maket_header align-items-center justify-content-center">
+		<div class="row m-0 maket_header align-items-center justify-content-center home-metric-grid">
 			<div class="col-lg col-6">
 				<div class="index_bg">
 					<h4>Pip Spread*</h4>
@@ -71,7 +75,7 @@
 	</div>
 <div class="container-fluid" style="background:#f5f5f5;">
 	<div class="container">
-		<div class="row m-0 maket_header  justify-content-center">
+		<div class="row m-0 maket_header justify-content-center home-product-grid">
 			<div class="col-lg-4 col-6">
 				<div class="index_bg2">
 					<h4>Forex</h4>
@@ -220,7 +224,7 @@
 		<div class="row m-0  justify-content-center  position-relative">
 			<div class="col-sm-12 text-center">
 				<h2 class="fwb mb-3">Begin Trading in Four Easy Steps</h2>	
-				<h6 class="mb-5">Trade alongside thousands globally and discover the EMCTrading advantage</h6>	
+				<h6 class="mb-5">Trade alongside thousands globally and discover the KOS Markets advantage</h6>
 				
 			</div>
 			<div class="index_bg3_line"></div>
@@ -254,8 +258,8 @@
 			</div>
 			<div class="col-12 text-center">
 				<div class="pt-5 banner_btn">											
-					<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-					<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 					
 				</div>
 			</div>
@@ -266,7 +270,7 @@
 		<div class="row m-0  justify-content-center  position-relative">
 			<div class="col-sm-12 text-center">
 				<h2 class="fwb mb-3">Flexible Payment Options</h2>	
-				<h6 class="mb-5">At EMCTrading, your convenience comes first. Browse our wide selection of payment methods designed to suit your preferences.</h6>	
+				<h6 class="mb-5">At KOS Markets, your convenience comes first. Browse our wide selection of payment methods designed to suit your preferences.</h6>
 				
 			</div>
 			<div class="col-12 text-center">

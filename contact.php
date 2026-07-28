@@ -1,7 +1,7 @@
 <?php
-	$title = 'EMCTrading';
-	$keywords = 'EMCTrading';
-	$description = 'EMCTrading';
+	$title = 'KOS Markets';
+	$keywords = 'KOS Markets';
+	$description = 'KOS Markets';
 ?>
 <?php include("header.php") ?>
 
@@ -24,23 +24,23 @@
 			</div>
 <!-- banner end -->
 <div class="container-fluid" style="background:#f5f5f5;">
-	<div class="container">
+	<div class="container contact-enquiries">
 		<div class="row m-0 maket_header justify-content-center">
 			<div class="col-sm-9 text-center pb-5">
 				<h2 class="fwb pt-4 pb-4">General Enquiries</h2>
 			</div>
 			<div class="col-sm-6">
-				<div class="index_bg2">
+				<div class="index_bg2 contact-enquiry-card">
 					<i class="fa fa-question-circle"></i>
 					<h4 class="mt-2">FAQ</h4>
 					<h6>Find quick answers to common trading questions in our FAQ section (coming soon).</h6>					
 				</div>
 			</div>
 			<div class="col-sm-6">
-				<div class="index_bg2">
+				<div class="index_bg2 contact-enquiry-card">
 					<i class="fa fa-envelope"></i>
 					<h4 class="mt-2">Send us an email </h4>
-					<h6>Reach out via info@emctrading.com and we'll get back to you in 24 hours. </h6>					
+					<h6>Reach out via info@kosmarkets.com and we'll get back to you in 24 hours. </h6>
 				</div>
 			</div>
 	    </div>	
@@ -58,12 +58,12 @@
 			<div class="col-sm-3 pb-3 pl-4 border-right">
 				<i class="fa fa-phone"></i>				
 				<h4 class="">Call Us:</h4>							
-				<p>Reach us via phone<br>+67 </p>
+				<p>Reach us via phone<br>+66 959804952</p>
 			</div>
 			<div class="col-sm-3 pb-3 pl-4 border-right">
 				<i class="fa fa-map-marker"></i>
 				<h4 class="">Office Address: </h4>							
-				<p>475/32 Soi Suthiporn, Prachasongkroh road, DinDaeng sub-district, DinDaeng district, Bangkok, Thailand</p>	
+				<p>477/34 Sutthiporn Soi, Prachasongkhro 2 Road, Din Daeng Subdistrict, Din Daeng District, Bangkok, Thailand</p>
 			</div>
 			<div class="col-sm-3 pb-3 pl-4">			
 				<i class="fa fa-clock-o "></i>
@@ -83,7 +83,7 @@
 				<h6>Please fill the form and send it with your message.</h6>
 			</div>
 			<div class="col-sm-12 table_tableContainer__IWTvn">
-				<form>
+				<form class="contact-message-form">
 				   <div class="row mb-3">
 					<div class="col">
 					  <input type="text" class="form-control" placeholder="First name">
@@ -100,8 +100,12 @@
 					  <input type="text" class="form-control" placeholder="Subject">
 					</div>
 				  </div>
-				  <div class="form-group">
-					<textarea class="form-control"  placeholder="Message" rows="3"></textarea>
+				  <div class="row">
+					<div class="col">
+					  <div class="form-group">
+						<textarea class="form-control"  placeholder="Message" rows="3"></textarea>
+					  </div>
+					</div>
 				  </div>
 				  
 				  <div class="text-center"><button type="submit" class="btn btn-primary mt-4 mb-4" style="min-width:250px;">Submit</button></div>
@@ -115,7 +119,7 @@
 		<div class="row m-0  justify-content-center  position-relative">
 			<div class="col-sm-12 text-center">
 				<h2 class="fwb mb-3">Begin Trading in Four Easy Steps</h2>	
-				<h6 class="mb-5">Trade alongside thousands globally and discover the EMC Trading advantage</h6>	
+				<h6 class="mb-5">Trade alongside thousands globally and discover the KOS Markets advantage</h6>
 				
 			</div>
 			<div class="index_bg3_line"></div>
@@ -149,8 +153,8 @@
 			</div>
 			<div class="col-12 text-center">
 				<div class="pt-5 banner_btn">											
-					<a href="#" class="btn btn-primary"><strong>Create account</strong></a>
-					<a href="#" class="btn btn-primary2"><strong>Try a demo</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary"><strong>Create account</strong></a>
+					<a href="https://client.kosmarkets.com/register/trader" class="btn btn-primary2"><strong>Try a demo</strong></a>
 					
 				</div>
 			</div>
