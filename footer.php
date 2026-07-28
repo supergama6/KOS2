@@ -3,7 +3,7 @@
 			<div class="row  footer">					
 				<div class="col-12" style="max-width:1080px;">					
 					<div class="pb-4 ">
-                        <img src="/images/header/logo2.png" alt="" width="180">
+                        <img src="/images/header/kosmarkets-logo.png" alt="KOS Markets" width="180">
                     </div>					
 					
 				</div>
