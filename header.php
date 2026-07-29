@@ -8,7 +8,8 @@
 	<title><?= $title; ?></title>
 	<meta name="keywords" content="<?= $keywords; ?>" />
 	<meta name="description" content="<?= $description; ?>" />
-	<link rel="shortcut icon" href="/images/favicon.ico" type="x-icon">		
+	<link rel="icon" href="/images/kosmarkets-favicon.png?v=20260729" type="image/png" sizes="192x192">
+	<link rel="shortcut icon" href="/images/kosmarkets-favicon.png?v=20260729" type="image/png">
     <link href="/css/bootstrap-reboot.min.css" rel="stylesheet"><!--重設所有 CSS -->
 	<link href="/css/bootstrap.min.css" rel="stylesheet"><!--Bootstrap 4 CSS -->
 	<link href="/css/font-awesome.css" rel="stylesheet">
