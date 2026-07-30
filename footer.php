@@ -106,6 +106,7 @@
 	<script src="/js/isScroll.js"></script>
 	<script src="/js/style.js"></script>
 	<script src="/js/echarts.min.js"></script> 	
+	<script src="/js/static-forms.js?v=20260730"></script>
 	
 	<script>
 	var chkcomhk=window.location.href;

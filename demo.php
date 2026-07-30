@@ -29,7 +29,7 @@
 	<div class="container p-0">
 		<div class="row justify-content-center align-items-center">
 			<div class="col-sm-6 table_tableContainer__IWTvn">
-				<form>
+				<form data-demo-registration>
 				  <div class="form-group">
 					<label>Full Name</label>
 					<input type="text" class="form-control" name="fullName">

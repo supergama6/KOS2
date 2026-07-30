@@ -83,27 +83,27 @@
 				<h6>Please fill the form and send it with your message.</h6>
 			</div>
 			<div class="col-sm-12 table_tableContainer__IWTvn">
-				<form class="contact-message-form">
+				<form class="contact-message-form" data-static-contact>
 				   <div class="row mb-3">
 					<div class="col">
-					  <input type="text" class="form-control" placeholder="First name">
+					  <input type="text" class="form-control" name="firstName" placeholder="First name" required>
 					</div>
 					<div class="col">
-					  <input type="text" class="form-control" placeholder="Last name">
+					  <input type="text" class="form-control" name="lastName" placeholder="Last name" required>
 					</div>
 				  </div>
 				  <div class="row mb-3">
 					<div class="col">
-					  <input type="text" class="form-control" placeholder="Phone">
+					  <input type="tel" class="form-control" name="phone" placeholder="Phone">
 					</div>
 					<div class="col">
-					  <input type="text" class="form-control" placeholder="Subject">
+					  <input type="text" class="form-control" name="subject" placeholder="Subject" required>
 					</div>
 				  </div>
 				  <div class="row">
 					<div class="col">
 					  <div class="form-group">
-						<textarea class="form-control"  placeholder="Message" rows="3"></textarea>
+					  <textarea class="form-control" name="message" placeholder="Message" rows="3" required></textarea>
 					  </div>
 					</div>
 				  </div>

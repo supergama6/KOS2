@@ -23,7 +23,7 @@
 							</div>
 						</div>
 						<div class="col-sm-6">
-							<img src="images/index/copy-trading-img.jpg">
+							<img src="/images/index/pamm-detail-img.webp" alt="CopyTrader platform">
 						</div>
 						
 					</div>
