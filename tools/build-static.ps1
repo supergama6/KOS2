@@ -60,6 +60,8 @@ foreach ($page in $pages) {
     $header = $header.Replace('<?= $description; ?>', $description)
 
     $output = Convert-PhpLinks -Content ($header + [Environment]::NewLine + $body + [Environment]::NewLine + $footerTemplate)
+    $output = $output.Replace('https://client.kosmarkets.com', 'https://client.kosbackoffice.com')
+    $output = $output.Replace('/js/static-forms.js?v=20260730', '/js/static-forms.js?v=20260812')
     $output = [regex]::Replace($output, '[ \t]+(?=\r?\n)', '')
     $output = $output.Replace("   `t", "`t")
     $destination = Join-Path $SourceRoot ($page.BaseName + '.html')

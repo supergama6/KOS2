@@ -36,7 +36,7 @@
         if (demoForm) {
             demoForm.addEventListener('submit', function (event) {
                 event.preventDefault();
-                window.location.assign('https://client.kosmarkets.com/register/trader');
+                window.location.assign('https://client.kosbackoffice.com/register/trader');
             });
         }
     });
